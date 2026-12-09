@@ -1,6 +1,6 @@
 ---
 name: front-tailwind
-description: Use sempre que for usar Tailwind em qualquer projeto que utilize Tailwind.
+description: Use quando for usar Tailwind em qualquer projeto que utilize Tailwind.
 license: Unlicense
 metadata:
   author: thiagoeti

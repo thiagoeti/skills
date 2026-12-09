@@ -1,6 +1,6 @@
 ---
 name: design-ui-ux
-description: Use sempre em todos layouts e designs as leis de UI/UX, Hick, Fitts, Miller, Jakob, Doherty, Zeigarnik, Peak-End, Von Restorff, Gestalt, sobrecarga de escolha, goal-gradient, heurísticas de Nielsen, auditoria de usabilidade, carga cognitiva, progressive disclosure, aplique e teste todas as leis.
+description: Use quando todos layouts e designs as leis de UI/UX, Hick, Fitts, Miller, Jakob, Doherty, Zeigarnik, Peak-End, Von Restorff, Gestalt, sobrecarga de escolha, goal-gradient, heurísticas de Nielsen, auditoria de usabilidade, carga cognitiva, progressive disclosure, aplique e teste todas as leis.
 license: Unlicense
 metadata:
   author: thiagoeti

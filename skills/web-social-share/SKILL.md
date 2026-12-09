@@ -1,6 +1,6 @@
 ---
 name: web-social-share
-description: Use sempre que trabalhar em og:* ou Open Graph. Metadados para compartilhar.
+description: Use quando trabalhar em og:* ou Open Graph. Metadados para compartilhar.
 license: Unlicense
 metadata:
   author: thiagoeti

@@ -1,6 +1,6 @@
 ---
 name: web-html-semantic
-description: Use sempre que trabalhar em qualquer HTML.
+description: Use quando trabalhar em qualquer HTML.
 license: Unlicense
 metadata:
   author: thiagoeti

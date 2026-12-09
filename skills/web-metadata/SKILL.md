@@ -1,6 +1,6 @@
 ---
 name: web-metadata
-description: Use sempre que trabalhar em HTML `<head>` ou metadados.
+description: Use quando trabalhar em HTML `<head>` ou metadados.
 license: Unlicense
 metadata:
   author: thiagoeti

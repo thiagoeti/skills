@@ -1,6 +1,6 @@
 ---
 name: astro-amplitude
-description: Use sempre que trabalhar em projetos Astro com Amplitude Analytics.
+description: Use quando trabalhar em projetos Astro com Amplitude Analytics.
 ---
 
 # astro-amplitude
