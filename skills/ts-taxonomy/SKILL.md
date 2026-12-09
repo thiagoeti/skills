@@ -1,6 +1,6 @@
 ---
 name: ts-taxonomy
-description: Use ao criar, editar ou revisar qualquer código TypeScript; use sempre — todo nome novo ou alterado (classe, interface, método, função, variável, arquivo, pasta, env, config, tabela, rota, comando, fila, métrica), mesmo sem pedido direto. Taxonomia e convenção de nomenclatura, prefixo ou sufixo são importantes. Nomeia pelo assunto primeiro e decide o caso pela camada.
+description: Use ao criar, editar ou revisar qualquer código TypeScript; todo nome novo ou alterado (classe, interface, método, função, variável, arquivo, pasta, env, config, tabela, rota, comando, fila, métrica), mesmo sem pedido direto. Taxonomia e convenção de nomenclatura, prefixo ou sufixo são importantes. Nomeia pelo assunto primeiro e decide o caso pela camada.
 license: Unlicense
 metadata:
   author: thiagoeti

@@ -1,6 +1,6 @@
 ---
 name: front-cdn
-description: Use sempre que for adicionar biblioteca ou script no projeto.
+description: Use quando for adicionar biblioteca ou script no projeto.
 license: Unlicense
 metadata:
   author: thiagoeti

@@ -1,6 +1,6 @@
 ---
 name: astro-sitemap
-description: Use sempre que trabalhar no sitemap em Astro. @astrojs/sitemap
+description: Use quando trabalhar no sitemap em Astro. @astrojs/sitemap
 license: Unlicense
 metadata:
   author: thiagoeti
