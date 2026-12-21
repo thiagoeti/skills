@@ -1,6 +1,6 @@
 ---
 name: obsidian
-description: Cria, edita e revisa notas Markdown de um vault Obsidian de estudo pessoal. Acionado quando o usuário editar arquivos Markdown, revisar Obsidian, análise de Vault, e tudo que for estudo pessoal. Use quando o usuário mencionar Obsidian ou Vault ou pedir explicitamente qualquer coisa relacionada.
+description: Use quando criar, editar e revisar notas Markdown de um vault Obsidian. Qualquer ação em Obsidian.
 allowed-tools: Read Edit Write Glob Grep Bash
 license: Unlicense
 metadata:
