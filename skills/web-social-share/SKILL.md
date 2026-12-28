@@ -14,9 +14,9 @@ Foco: prévia de link no WhatsApp.
 
 ## Regra nº 1: principal
 
-- Imagem já existe → não mexer.
+- OG já existe → não recriar, exceto se o usuário solicitar.
 - Não existe → criar.
-- Página alterada → conferir se a imagem ainda corresponde ao conteúdo, se não, criar uma nova;
+- Página alterada → manter o OG atual e avisar o usuário.
 
 **Se solicitado atualização, atualize sem questionar.**
 
@@ -83,3 +83,11 @@ No WhatsApp ela aparece com ~270px de largura (4 a 5 vezes menor) e pode ter as 
 
 1. Conferir cada página tem sua própria imagem e seus próprios metadados. Vale para qualquer framework (Astro, Next.js ou outro).
 2. Conferir cada imagem: componentes grandes, texto legível e nada cortado.
+
+## HTML
+
+Todo HTML de `.og/` leva `noindex` no `<head>`: ele só serve para gerar a imagem e não deve aparecer em buscadores se for publicado por engano.
+
+```html
+<meta name="robots" content="noindex">
+```

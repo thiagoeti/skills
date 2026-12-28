@@ -1,6 +1,6 @@
 ---
-name: creative
-description: Use para brainstorm, criatividade, inovação, ideias, produtos, funcionalidades, features, campanhas, marcas, melhorias. Acione sempre que o usuário pedir ideias, alternativas ou criatividade.
+name: base-creative
+description: Use para brainstorm, criatividade, inovação, ideias, produtos, funcionalidades, features, campanhas, marcas, melhorias. Acione sempre que o usuário pedir ideias, alternativas ou criatividade. `creative`
 license: Unlicense
 metadata:
   author: thiagoeti

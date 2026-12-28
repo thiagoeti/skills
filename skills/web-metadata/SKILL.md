@@ -23,21 +23,34 @@ O `<head>` da página.
 
 ```html
 <!doctype html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
+
+	<!-- Base -->
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="robots" content="index, follow" />
-  <title>Título da página | Marca</title>
-  <meta name="description" content="Resumo da página.">
+
+	<!-- Page -->
+  <title>Page title | Brand</title>
+  <meta name="description" content="Page summary.">
 	<meta name="author" content="@thiagoeti" />
-	<link rel="alternate" type="text/plain" href="https://exemplo.com/llms.txt" title="llms.txt" />
-  <link rel="canonical" href="https://exemplo.com/pagina">
-  <link rel="icon" href="/favicon.ico" sizes="32x32">
-  <link rel="icon" href="/icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+	<!-- URL -->
+  <link rel="canonical" href="https://example.com/page">
+	<!-- GEO AI LLMs -->
+	<link rel="describedby" href="https://example.com/llms.txt" />
+	<link rel="alternate" type="text/markdown" href="https://example.com/index.md" />
+	<link rel="alternate" type="application/json" href="https://example.com/index.json" />
+
+	<!-- Brand -->
+	<link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/logo.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0f172a">
-  <!-- og:* -->
+
+  <!-- Social: og:* -->
+
 </head>
 ```
