@@ -83,3 +83,11 @@ No WhatsApp ela aparece com ~270px de largura (4 a 5 vezes menor) e pode ter as 
 
 1. Conferir cada página tem sua própria imagem e seus próprios metadados. Vale para qualquer framework (Astro, Next.js ou outro).
 2. Conferir cada imagem: componentes grandes, texto legível e nada cortado.
+
+## HTML
+
+Todo HTML de `.og/` leva `noindex` no `<head>`: ele só serve para gerar a imagem e não deve aparecer em buscadores se for publicado por engano.
+
+```html
+<meta name="robots" content="noindex">
+```
